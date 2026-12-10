@@ -1,0 +1,32 @@
+# Скомпилированные файлы
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.out
+
+# Папки сборки
+Debug/
+Release/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# Служебные файлы Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.sdf
+*.VC.db
+*.ipch
+
+# Системные файлы
+Thumbs.db
+.DS_Store
